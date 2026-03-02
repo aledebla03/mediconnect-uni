@@ -1,0 +1,73 @@
+@import "tailwindcss";
+@import "react-datepicker/dist/react-datepicker.css";
+@import "react-calendar/dist/Calendar.css";
+
+.react-datepicker {
+  font-family: inherit;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+.react-datepicker__header {
+  background: #f0fdfa;
+  border-bottom: 1px solid #e5e7eb;
+}
+.react-datepicker__current-month,
+.react-datepicker-time__header {
+  color: #0d9488;
+  font-weight: 600;
+}
+.react-datepicker__day--selected,
+.react-datepicker__day--keyboard-selected,
+.react-datepicker__time-list-item--selected {
+  background-color: #0d9488 !important;
+  color: #fff !important;
+}
+.react-datepicker__day:hover {
+  background-color: #ccfbf1;
+}
+.react-datepicker__day--disabled {
+  color: #d1d5db !important;
+}
+
+.react-calendar {
+  font-family: inherit;
+  border: none;
+  border-radius: 0.75rem;
+  width: 100%;
+}
+.react-calendar__navigation button {
+  color: #0d9488;
+  font-weight: 600;
+  border-radius: 0.5rem;
+}
+.react-calendar__navigation button:hover {
+  background: #f0fdfa;
+}
+.react-calendar__tile--active {
+  background: #0d9488 !important;
+  color: #fff !important;
+  border-radius: 0.5rem;
+}
+.react-calendar__tile:hover {
+  background: #ccfbf1;
+  border-radius: 0.5rem;
+}
+.react-calendar__tile--now {
+  background: #f0fdfa;
+  border-radius: 0.5rem;
+}
+.react-calendar__tile--has-appointment {
+  position: relative;
+}
+.react-calendar__tile--has-appointment::after {
+  content: "";
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 6px;
+  height: 6px;
+  background: #0d9488;
+  border-radius: 50%;
+}
